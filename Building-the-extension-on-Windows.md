@@ -12,9 +12,9 @@ Open the console as an administrator, install
 Git, Node.js and Yarn with Chocolatey.
 
 ```shell
-choco install git -y --version 2.18.0
-choco install nodejs-lts -y --version 8.11.3
-choco install yarn --ignore-dependencies -y --version 1.7.0
+choco install git -y --version 2.21.0
+choco install nodejs-lts -y --version 10.15.3
+choco install yarn --ignore-dependencies -y --version 1.15.2
 ```
 
 Open the console as the current user, check the installed build dependencies.
@@ -33,8 +33,8 @@ build the extension for the intended browsers.
 
 ```shell
 # clone repository (replace <version>)
-git clone --depth 1 --branch v<version> https://github.com/dessant/google-us-search-provider.git
-cd google-us-search-provider
+git clone --depth 1 --branch v<version> https://github.com/dessant/search-google-us.git
+cd search-google-us
 
 # install dependencies
 yarn
