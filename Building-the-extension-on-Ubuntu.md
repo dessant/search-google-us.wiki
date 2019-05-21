@@ -33,8 +33,8 @@ Open the console, build the extension for the intended browsers.
 
 ```shell
 # clone repository (replace <version>)
-git clone --depth 1 --branch v<version> https://github.com/dessant/google-us-search-provider.git
-cd google-us-search-provider
+git clone --depth 1 --branch v<version> https://github.com/dessant/search-google-us.git
+cd search-google-us
 
 # install Node.js
 nvm install
