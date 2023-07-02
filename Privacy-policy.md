@@ -1,0 +1,1 @@
+The developer does not collect any personal data from this extension.
