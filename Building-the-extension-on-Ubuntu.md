@@ -1,4 +1,8 @@
-This guide has been tested on Ubuntu 22.04, with Bash.
+This guide has been tested in the following environment:
+
+* Operating system: Ubuntu 24.04
+* CPU architecture: x64
+* CLI: Bash
 
 ## Preparing the Environment
 
@@ -10,7 +14,7 @@ Open the console, install Git and nvm.
 ```shell
 sudo apt update && sudo apt install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.4/install.sh | bash
 source ~/.bashrc
 ```
 
@@ -32,11 +36,11 @@ Open the console, build the extension for the intended browser.
 git clone --depth 1 --branch v<version> https://github.com/dessant/search-google-us.git
 cd search-google-us
 
-# install Node.js
+# install Node.js version specified in .nvmrc
 nvm install
 
 # install dependencies
-npm install --legacy-peer-deps
+npm ci
 
 # build for Chrome
 npm run build:prod:zip:chrome
